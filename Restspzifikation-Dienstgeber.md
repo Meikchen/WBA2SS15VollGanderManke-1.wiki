@@ -61,4 +61,8 @@ Löschen | /equipments/halterungen/:id | delete | Löscht eine Halterung | text/
 ## Drohne
 Name | Ressource | Methode | Semantik | content-type(req) | content-type(res)
 --- | --- | --- | --- | --- | --- 
-Erstelle Drohne | /equipments/drohnen | Get | Legt eine Drohne an | application/j
+Erstelle Drohne | /equipments/drohnen | Get | Legt eine Drohne an | application/json | application/json
+Zeige alle Drohnen | /equipments/drohnen | Post | Gibt alle Drohnen aus | text/plain | application/json
+Aktualisierung | /equipments/drohnen/:id | PUT | Aktualisiert die Informationen einer Drohne | application/json | application/json 
+Zeigt eine Drohne | /equipments/drohnen/:id | GET |Gibt unter ID folgende Drohne aus | application/json| application/json oder status 404
+Löschen | /equipments/drohnen/:id | delete | Löscht eine Drohne | text/plain | text plain
