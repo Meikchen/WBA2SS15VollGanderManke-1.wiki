@@ -1,0 +1,8 @@
+# Event-Manager
+
+Als Erstes wurde überlegt, einen Event-Manger zu erstellen. In diesem sollte es zum Einen möglich sein ein Event mit dem Zeitraum, Art der Veranstaltung, Ort und einer kleinen Beschreibung anzulegen.Diese Idee war jedoch zu unspezifisch und dem Team wurde nahe gelegt sich auf eine bestimmte Art der Veranstaltung festzulegen.Daraufhin wurde beschlossen sie auf Musik-Events zu beschränken. Doch auch dies war nicht spezifisch genug, da nicht klar sei um welche Art von Musik-Events es sich handeln soll (Konzerte, Auftritte in Pubs/Kneipen etc.). Nach Absprache mit den Tutoren wurde diese Idee dann komplett verworfen.
+
+## Kameraverleih
+
+Die folgende Idee entstand, indem das Team Überlegungen anstellte was im speziellen die Socialnetwork Generation gebrauchen könnte. Heraus kam ein Verleihsystem auf einer Dienstleister Basis im Multimedia-Bereich. Das bedeutet, dass z.B ein Kameramann oder ein Tontechniker etc. seine Dienste anbieten kann. Dabei sollte dieser angeben, welche Dienste er anbietet und welches Equipment er mitbringt.Der Dienstnutzer wiederum sollte angeben können, welche Dienste er benötigt, für welchen Zweck, in welchem Zeitraum und in welchem Einsatzgebiet. Beide Seiten können die jeweiligen Profile betrachten und Anfragen stellen.<br/>
+Im laufe der Überlegungen, wurde dem Team bewusst, dass auch bei diesem Vorhaben die Ressourcen ausarten würden und sich das Projekt nicht für den gegebenen Zeitraum eignet.    
